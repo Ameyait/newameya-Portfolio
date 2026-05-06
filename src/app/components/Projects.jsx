@@ -10,7 +10,6 @@ export default function Projects() {
 
           {/* BLUE SHAPE — HIDDEN ON MOBILE, VISIBLE ON DESKTOP */}
           <div className="absolute top-0 right-0 w-32 h-80 bg-blue-500 opacity-90 clip-path-polygon z-0 hidden md:block"></div>
-
           <style>{`
             .clip-path-polygon {
               clip-path: polygon(100% 0, 100% 60%, 40% 100%, 0 100%, 0 0);
@@ -35,97 +34,95 @@ export default function Projects() {
 
 
         <ProjectItem
-          image="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&w=1200&q=80"
-          title="SAP CPI Integrations"
-          description="Designed, developed and deployed SAP CPI flows for multi-system data 
-          exchange, real-time monitoring dashboards, error handling, and secure integrations."
-          points={[
-            "SAP CPI iFlows",
-            "Cloud Integration Runtime",
-            "End-to-End System Connectivity",
-            "Monitoring Dashboards",
-          ]}
-          reversed={true}
-        />
+  image="/project_assets/SAP-cpi.avif"
+  title="SAP CPI Integration Services"
+  description="We design and implement SAP CPI integrations to seamlessly connect your business systems. Our solutions enable secure data exchange, real-time processing, and efficient workflow automation helping your business operate faster and more reliably."
+  points={[
+    "Custom SAP CPI iFlow Development",
+    "Secure Cloud Integration (SAP Cloud Platform Integration)",
+    "End-to-End System Connectivity (SAP & Third-Party Systems)",
+    "Real-Time Monitoring & Error Handling",
+  ]}
+  reversed={true}
+/>
 
-        <ProjectItem
-          image="https://etedge-insights.com/wp-content/uploads/2025/10/AI-Automation.png"
-          title="AI Automation Suite"
-          description="End-to-end automation platform with chatbot support, NLP-based 
-          data extraction, conversational AI, and automated task workflows."
-          points={[
-            "NLP Document Extraction",
-            "Conversational Chatbot",
-            "Workflow Automation Engine",
-            "AI-powered Insights",
-          ]}
-          reversed={false}
-        />
+<ProjectItem
+  image="/project_assets/AI-Automation.png"
+  title="AI Automation Solutions"
+  description="We help businesses automate repetitive tasks and improve efficiency using AI-powered solutions. Our AI automation systems streamline workflows, enhance customer interactions, and provide valuable insights to support smarter decision-making."
+  points={[
+    "Intelligent Document Processing (NLP-based data extraction)",
+    "AI Chatbots for Customer Support & Engagement",
+    "Automated Workflow & Task Management",
+    "Data Insights & Smart Decision Support",
+  ]}
+  reversed={false}
+/>
 
-        <ProjectItem
-          image="https://cedcommerce.com/blog/wp-content/uploads/2017/02/2.png"
-          title="Online Booking System"
-          description="A fast, user-friendly booking system enabling customers to schedule services anytime."
-          points={[
-            "24/7 Online Booking",
-            "Smart Booking Flow",
-            "Customer Notifications",
-            "Zero Manual Errors",
-          ]}
-          reversed={true}
-        />
+<ProjectItem
+  image="/project_assets/online_booking.png"
+  title="Online Booking System"
+  description="A smart and efficient online booking system that allows customers to schedule services anytime, while helping businesses manage bookings, reduce manual work, and improve customer experience."
+  points={[
+    "24/7 Online Booking & Scheduling",
+    "Simple and User-Friendly Booking Flow",
+    "Automated Customer Notifications & Reminders",
+    "Error-Free Booking Management",
+  ]}
+  reversed={true}
+/>
 
-        <ProjectItem
-          image="https://static.vecteezy.com/system/resources/previews/022/882/362/non_2x/time-management-banner-with-character-and-text-place-can-use-for-web-banner-infographics-hero-images-flat-isometric-illustration-vector.jpg"
-          title="Smart Time Slot Management"
-          description="Automatically assigns time slots based on peak hours, staff availability and customer demand."
-          points={[
-            "Peak Hour Intelligence",
-            "Zero Conflicts",
-            "Auto Adjustments",
-            "Improved Efficiency",
-          ]}
-          reversed={false}
-        />
+<ProjectItem
+  image="/project_assets/time_management.jpg"
+  title="Smart Time Slot Management System"
+  description="Optimize your scheduling with an intelligent system that automatically assigns time slots based on demand, staff availability, and peak hours reducing conflicts and improving operational efficiency."
+  points={[
+    "Intelligent Peak Hour & Demand Management",
+    "Zero Booking Conflicts & Overlaps",
+    "Automatic Time Slot Adjustments",
+    "Increased Efficiency & Resource Utilization",
+  ]}
+  reversed={false}
+/>
 
-        <ProjectItem
-          image="https://www.datocms-assets.com/63775/1738779950-customer-relationship-management.jpg?auto=format&w=1600"
-          title="Customer & User CRM"
-          description="Complete CRM that captures user preferences, visits, and loyalty data."
-          points={[
-            "Customer Profiles",
-            "Preferences Tracking",
-            "Visit History",
-            "Loyalty Intelligence",
-          ]}
-          reversed={true}
-        />
+<ProjectItem
+  image="/project_assets/crm.png"
+  title="Customer & User CRM System"
+  description="Manage and understand your customers better with a powerful CRM system that tracks user behavior, preferences, and interactions helping you improve engagement, retention, and overall business growth."
+  points={[
+    "Centralized Customer Profiles",
+    "User Preferences & Behavior Tracking",
+    "Complete Visit & Interaction History",
+    "Loyalty Insights & Customer Retention Tools",
+  ]}
+  reversed={true}
+/>
 
-        <ProjectItem
-          image="https://resources.erp.compare/wp-content/uploads/2024/06/Top-10-ERPs-for-service.jpg"
-          title="Multi-Branch & Enterprise Control"
-          description="Operate multiple branches with a unified dashboard for customers, staff, revenue & analytics."
-          points={[
-            "Branch-Level Dashboards",
-            "Role-Based Access",
-            "Unified Operations",
-            "Enterprise Scalability",
-          ]}
-          reversed={false}
-        />
+<ProjectItem
+  image="/project_assets/ERPs-for-service.jpg"
+  title="Multi-Branch & Enterprise Management System"
+  description="Manage and monitor all your business branches from a single, centralized platform. Gain real-time visibility into operations, staff performance, customer data, and revenue helping you make faster and smarter business decisions."
+  points={[
+    "Centralized Dashboard for All Branches",
+    "Secure Role-Based Access Control",
+    "Unified Operations & Data Management",
+    "Scalable System for Growing Enterprises",
+  ]}
+  reversed={false}
+/>
 
-        <ProjectItem
-          image="https://static.vecteezy.com/system/resources/previews/026/567/943/original/human-resources-management-hr-department-employer-selects-candidates-online-recruitment-agency-employment-headhunting-business-modern-flat-cartoon-style-illustration-on-white-background-vector.jpg"
-          title="Staff & Resource Management"
-          description="Manage staff shifts, assignments, availability, and performance from one centralized dashboard. Improves accountability, balances workloads, and boosts overall team productivity with real-time visibility."
-          points={[
-            "Shift & Availability Tracking",
-            "Performance Monitoring",
-            "Workload Balancing",
-            "Real-Time Resource Visibility",
-          ]}
-          reversed={true}
-        />
+<ProjectItem
+  image="/project_assets/staff_recruiting.jpg"
+  title="Staff & Resource Management System"
+  description="Efficiently manage your workforce with a centralized system that tracks staff availability, assignments, and performance in real time. Improve productivity, balance workloads, and ensure smooth operations across your organization."
+  points={[
+    "Staff Shift & Availability Tracking",
+    "Real-Time Performance Monitoring",
+    "Smart Workload Distribution",
+    "Complete Resource Visibility",
+  ]}
+  reversed={true}
+/>
 
       </div>
     </section>

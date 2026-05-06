@@ -43,10 +43,9 @@ export default function Cover() {
 
           {/* Company Matter */}
           <p className="mt-4 text-gray-700 text-sm leading-relaxed">
-            Ameya IT Solutions specializes in SAP Integration, Cloud Engineering,
-            AI Automation, and full-stack development. We help businesses innovate,
-            modernize operations, and accelerate digital transformation with
-            scalable enterprise solutions.
+           Ameya IT Solutions helps businesses grow through powerful web development, cloud engineering, SAP 
+integration, and AI-driven automation. We deliver scalable, efficient, and cost-effective solutions tailored 
+to your business needs. 
           </p>
 
           {/* IMAGE (NEW IMAGE YOU REQUESTED) */}
@@ -142,9 +141,9 @@ export default function Cover() {
             </h1>
 
             <p className="text-gray-600 text-base mt-6 leading-relaxed">
-              Ameya IT Solutions specializes in SAP Integration, Cloud
-              Engineering, AI Automation, and full-stack development helping
-              businesses innovate and accelerate digital transformation.
+               Ameya IT Solutions helps businesses grow through powerful web development, cloud engineering, SAP 
+integration, and AI-driven automation. We deliver scalable, efficient, and cost-effective solutions tailored 
+to your business needs. 
             </p>
           </div>
         </div>

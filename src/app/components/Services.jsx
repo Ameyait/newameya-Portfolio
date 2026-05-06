@@ -5,50 +5,37 @@ import { useState } from "react";
    IMAGE CONSTANTS
 ------------------------------------------*/
 const SERVICE_IMAGES = {
-  customSoftware:
-    "https://www.xavor.com/wp-content/uploads/2023/05/Custom-Software-Development.webp",
+  customSoftware: "/assets/Custom-Software-Development.png",
 
-  webApp:
-    "https://www.simpalm.com/wp-content/uploads/Web-Application.webp",
+  webApp: "/assets/Web-Application.webp",
 
-  mobileApp:
-    "https://powergatesoftware.com/wp-content/uploads/2025/06/mobile-app-development-trends-in-2025-2-1200x900.jpg",
+  WebApplication: "/assets/Complete-Web-Development.png",
 
-  aiDev:
-    "https://reizend.ai/assets/img/ai/2.jpg",
+  mobileApp: "/assets/mobile-app-development.jpg",
 
-  softwareProduct:
-    "https://cdn-cchkmpj.nitrocdn.com/CJXGnJvCvbQYOSNVvxpLvOYcHhpJDKbH/assets/images/optimized/rev-7a103a8/ossisto.com/wp-content/uploads/2024/10/Choosing-the-Right-Software-Product-Development-Company.webp",
+  aiDev: "/assets/aidev.jpg",
 
-  enterpriseSoftware:
-    "https://brainit.com/wp-content/uploads/2023/05/10276612_4421964-1024x1024.webp",
+  softwareProduct: "/assets/MVP.jpg",
 
-  saasDev:
-    "https://binaryfolks.com/wp-content/uploads/2025/08/Intro-14.png",
+  enterpriseSoftware: "/assets/Capabilities-devops.png",
 
-  integration:
-    "https://www.infomazeelite.com/wp-content/uploads/2022/02/Custom-API-Integration-and-Development.png",
+  saasDev: "/assets/API-Integration.png",
 
-  mvp:
-    "https://www.talentica.com/wp-content/uploads/2023/09/MVP-DEVELOPMENT-1.jpg",
+  integration: "/assets/API-Integration.png",
 
-  poc:
-    "https://www.developcoins.com/newfront/poc-development/what-is-proof-of-concept.svg",
+  mvp: "/assets/MVP.jpg",
 
-  devops:
-    "https://ictechlabs.com/wp-content/uploads/2023/05/devops_6-ai.jpg",
+  poc: "/assets/MVP.jpg",
 
-  cloudMigration:
-    "https://d2v4wz5vk7guj6.cloudfront.net/wp-content/uploads/2021/07/CD_Cloud_Migration.jpg",
+  devops: "/assets/Capabilities-devops.png",
 
-  backend:
-    "https://ossisto.com/wp-content/uploads/2024/04/Backend-Development-Services.webp",
+  cloudMigration: "/assets/Web-Application.webp",
 
-  frontend:
-    "https://techsignific.com/wp-content/uploads/2020/06/frontend_graphic1.png",
+  backend: "/assets/Custom-Software-Development.png",
 
-  maintenance:
-    "https://www.infomazeelite.com/wp-content/uploads/2022/02/Why-Choose-to-Hire-Software-Maintenance-Team-from-Infomaze.png",
+  frontend: "/assets/Web-Application.webp",
+
+  maintenance: "/assets/Software-Maintenance.png",
 };
 
 /* -----------------------------------------
@@ -82,16 +69,10 @@ export default function Services() {
 ------------------------------------------*/
 const servicesList = [
   {
-    title: "Custom Software Development",
-    img: SERVICE_IMAGES.customSoftware,
-    detail:
-      "We design and develop tailored software that fits your exact business workflows. Built for speed, security, and long-term performance. Ensures seamless automation across departments. Reduces operational effort and improves accuracy. Perfect for businesses needing custom digital transformation.",
-  },
-  {
-    title: "Web Application Development",
+    title: "Full-Stack Development",
     img: SERVICE_IMAGES.webApp,
     detail:
-      "Modern, responsive and secure web applications for all industries. Developed using enterprise-grade technologies. Designed for fast performance and smooth user experience. Supports scaling as your business grows. Ideal for SaaS platforms, portals, and enterprise dashboards.",
+      "We build complete web applications with modern frontend and backend technologies. Includes responsive UI development, secure APIs, authentication, microservices and scalable architectures. Built using React, Next.js, FastAPI and Node.js for high performance and smooth user experience. Ideal for portals, dashboards, enterprise systems and SaaS platforms.",
   },
   {
     title: "Mobile App Development",
@@ -105,29 +86,29 @@ const servicesList = [
     detail:
       "AI-powered chatbots, automation engines and intelligent workflows. Uses NLP, machine learning and predictive analytics. Reduces manual operations with smart automation. Enhances customer experience through instant responses. Ideal for enterprises adopting AI transformation.",
   },
+  { title: "Web Application Development", 
+    img: SERVICE_IMAGES.WebApplication, 
+    detail: 
+      "Modern, responsive and secure web applications for all industries. Developed using enterprise-grade technologies. Designed for fast performance and smooth user experience. Supports scaling as your business grows. Ideal for SaaS platforms, portals, and enterprise dashboards.", },
   {
-    title: "SaaS Application Development",
-    img: SERVICE_IMAGES.saasDev,
+    title: "Custom Software & SaaS Development",
+    img: SERVICE_IMAGES.customSoftware,
     detail:
-      "Multi-tenant, cloud-based SaaS application development. Includes subscription management, user roles and billing systems. Designed for global performance and zero downtime. Highly secure and ready for rapid scaling. Ideal for launching commercial software platforms.",
+      "We design and develop custom software and cloud-based SaaS platforms tailored to your business workflows. Includes scalable architectures, subscription systems, user roles, billing modules and secure multi-tenant environments. Built for speed, security and long-term performance. Ideal for businesses looking for digital transformation and commercial software solutions.",
   },
   {
     title: "Software Integration Services",
     img: SERVICE_IMAGES.integration,
     detail:
+
+    
       "Seamless integration of ERP, CRM, API and cloud systems. Enables smooth communication between all your platforms. Removes data silos and synchronization issues. Automates workflows across multiple apps. Perfect for companies expanding their digital ecosystem.",
   },
   {
-    title: "MVP Software Development",
+    title: "MVP & PoC Development",
     img: SERVICE_IMAGES.mvp,
     detail:
-      "Rapid development of a Minimum Viable Product for your idea. Includes only core features to test user interest. Helps attract investors with real working prototypes. Saves development cost and time. Ideal for startups validating product-market fit.",
-  },
-  {
-    title: "PoC Development Services",
-    img: SERVICE_IMAGES.poc,
-    detail:
-      "Proof-of-Concept solutions to test technical feasibility. Helps evaluate ideas before full investment. Reduces risk by validating assumptions early. Useful for innovative or experimental projects. Ensures you move forward with confidence.",
+      "We build MVPs and Proof-of-Concept solutions to validate your ideas before full-scale development. Helps test technical feasibility, user interest and product-market fit with minimal investment. Reduces risk, saves time and supports faster decision-making. Ideal for startups and businesses exploring innovative product ideas.",
   },
   {
     title: "DevOps Development Services",
@@ -136,23 +117,12 @@ const servicesList = [
       "Automation of CI/CD pipelines, builds and deployments. Enhances release speed with reliable workflows. Uses Docker, Kubernetes and monitoring tools. Reduces downtime and improves deployment stability. Ideal for modern cloud-based development teams.",
   },
   {
-    title: "Back-end Development Services",
-    img: SERVICE_IMAGES.backend,
-    detail:
-      "High-performance backend systems and APIs for any platform. Built using FastAPI, Node.js and secure architectures. Supports microservices, authentication and data processing. Scalable for enterprise workloads and large traffic. Ensures secure and reliable server-side operations.",
-  },
-  {
-    title: "Front-End Development Services",
-    img: SERVICE_IMAGES.frontend,
-    detail:
-      "Pixel-perfect UI development with React, Next.js and Angular. Delivers smooth navigation and clean interface design. Fully responsive across all devices and browsers. Optimized for fast load times and accessibility. Ideal for modern web dashboards and apps.",
-  },
-  {
     title: "Software Maintenance & Support",
     img: SERVICE_IMAGES.maintenance,
     detail:
       "Continuous monitoring and maintenance for your applications. Includes bug fixes, updates and performance improvements. Ensures long-term stability and security. Reduces system downtime through proactive support. Ideal for businesses requiring reliable long-term assistance.",
   },
+ 
 ];
 
 /* -----------------------------------------

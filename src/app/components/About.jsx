@@ -67,34 +67,36 @@ export default function About() {
         <h2 className="text-3xl sm:text-4xl font-bold tracking-wide">ABOUT</h2>
 
         <p className="mt-4 sm:mt-6 text-xs sm:text-lg leading-relaxed text-gray-100">
-          Ameya IT Solutions blends creative intelligence with cutting-edge technology
-          to deliver AI, SAP, cloud, and immersive digital experiences. We build smart,
-          scalable solutions that help businesses grow stronger and future-ready.
+          Ameya IT Solutions is a technology-driven company focused on delivering reliable and scalable 
+digital solutions. We help businesses streamline operations, improve efficiency, and accelerate 
+growth through modern technologies like web development, cloud computing, SAP integration, 
+and AI automation. 
           <br /><br />
-          We deliver innovative, automation-driven solutions to improve efficiency and
-          customer satisfaction.
+         Our approach is simple understand your business needs, design the right solution, and deliver 
+high-quality results on time. We focus on performance, security, and long-term value for our 
+clients. 
         </p>
 
         {/* Bullet points */}
         <div className="mt-6 sm:mt-8 space-y-4 text-gray-100">
           <div className="flex gap-3 items-center">
             <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white"></div>
-            <p className="text-xs sm:text-sm">Full-Stack Web & Mobile Development</p>
+            <p className="text-xs sm:text-sm">Custom Web & Mobile Application Development</p>
           </div>
 
           <div className="flex gap-3 items-center">
             <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white"></div>
-            <p className="text-xs sm:text-sm">AI-powered Automation & Chatbots</p>
+            <p className="text-xs sm:text-sm">AI Automation & Chatbot Solutions</p>
           </div>
 
           <div className="flex gap-3 items-center">
             <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white"></div>
-            <p className="text-xs sm:text-sm">Cloud Deployments & DevOps</p>
+            <p className="text-xs sm:text-sm">Cloud Infrastructure & DevOps Services</p>
           </div>
 
           <div className="flex gap-3 items-center">
             <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white"></div>
-            <p className="text-xs sm:text-sm">SAP CPI Integrations & Monitoring</p>
+            <p className="text-xs sm:text-sm">SAP Integration & Process Optimization</p>
           </div>
         </div>
       </div>
