@@ -12,8 +12,12 @@ export default function Projects() {
           <div className="absolute top-0 right-0 w-32 h-80 bg-blue-500 opacity-90 clip-path-polygon z-0 hidden md:block"></div>
           <style>{`
             .clip-path-polygon {
-              clip-path: polygon(100% 0, 100% 60%, 40% 100%, 0 100%, 0 0);
+              
+            clip-path: polygon(100% 0, 100% 60%, 40% 100%, 0 100%, 0 0);
             }
+
+
+            
           `}</style>
 
           <div className="relative z-10">
@@ -107,6 +111,8 @@ export default function Projects() {
     "Secure Role-Based Access Control",
     "Unified Operations & Data Management",
     "Scalable System for Growing Enterprises",
+
+    
   ]}
   reversed={false}
 />
