@@ -37,7 +37,7 @@ export default function Projects() {
         ===================================================== */}
 
 
-        <ProjectItem
+        {/*<ProjectItem
   image="/project_assets/SAP-cpi.avif"
   title="SAP CPI Integration Services"
   description="We design and implement SAP CPI integrations to seamlessly connect your business systems. Our solutions enable secure data exchange, real-time processing, and efficient workflow automation helping your business operate faster and more reliably."
@@ -48,7 +48,7 @@ export default function Projects() {
     "Real-Time Monitoring & Error Handling",
   ]}
   reversed={true}
-/>
+/>*/}
 
 <ProjectItem
   image="/project_assets/AI-Automation.png"

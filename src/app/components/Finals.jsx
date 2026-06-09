@@ -29,8 +29,7 @@ export default function IndustriesPartnerEngagement() {
           ].map((item, i) => (
             <span
               key={i}
-              className="px-6 py-3 bg-white border border-blue-300 rounded-full text-blue-600 
-              shadow-sm hover:bg-blue-50 transition"
+              className="px-6 py-3 bg-white border border-blue-300 rounded-full text-blue-600 shadow-sm hover:bg-blue-50 transition"
             >
               {item}
             </span>

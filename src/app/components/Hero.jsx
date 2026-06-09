@@ -14,7 +14,7 @@ export default function Cover() {
       <div className="block sm:hidden w-full bg-white rounded-2xl overflow-hidden flex flex-col relative">
 
         {/* BLUE APPBAR */}
-        <div className="w-full bg-blue-600 py-4 px-5 flex items-center gap-3 shadow-md">
+        {/* <div className="w-full bg-blue-600 py-4 px-5 flex items-center gap-3 shadow-md">
           <img
             src="/ameya_logo.png"
             alt="Ameya Logo"
@@ -28,7 +28,7 @@ export default function Cover() {
               Your Vision and Our Innovation
             </p>
           </div>
-        </div>
+        </div>*/}
 
         {/* MAIN CONTENT */}
         <div className="p-6">
@@ -43,9 +43,7 @@ export default function Cover() {
 
           {/* Company Matter */}
           <p className="mt-4 text-gray-700 text-sm leading-relaxed">
-           Ameya IT Solutions helps businesses grow through powerful web development, cloud engineering, SAP 
-integration, and AI-driven automation. We deliver scalable, efficient, and cost-effective solutions tailored 
-to your business needs. 
+           Transforming ideas into impactful digital solutions through advanced web technologies, cloud innovation, and intelligent automation. We build scalable, efficient, and future-ready platforms designed to support evolving business needs.
           </p>
 
           {/* IMAGE (NEW IMAGE YOU REQUESTED) */}
@@ -75,7 +73,7 @@ to your business needs.
           <div
             className="
               absolute top-0 left-0 w-full 
-              h-[350px] md:h-[380px] bg-blue-600
+              h-[300px] md:h-[300px] bg-blue-600
             "
             style={{
               clipPath: "polygon(0 0, 80% 0, 0 100%)",
@@ -110,7 +108,7 @@ to your business needs.
             />
           </div>
 
-          {/* LOGO + TITLE */}
+          {/*
           <div className="absolute top-10 left-10 text-white">
             <div className="flex items-center gap-3">
               <img
@@ -127,7 +125,7 @@ to your business needs.
                 </p>
               </div>
             </div>
-          </div>
+          </div>*/}
 
           {/* COMPANY PROFILE TEXT */}
           <div className="absolute bottom-10 left-12 max-w-md">
@@ -141,9 +139,7 @@ to your business needs.
             </h1>
 
             <p className="text-gray-600 text-base mt-6 leading-relaxed">
-               Ameya IT Solutions helps businesses grow through powerful web development, cloud engineering, SAP 
-integration, and AI-driven automation. We deliver scalable, efficient, and cost-effective solutions tailored 
-to your business needs. 
+               Transforming ideas into impactful digital solutions through advanced web technologies, cloud innovation, and intelligent automation. We build scalable, efficient, and future-ready platforms designed to support evolving business needs.
             </p>
           </div>
         </div>

@@ -67,9 +67,9 @@ export default function About() {
         <h2 className="text-3xl sm:text-4xl font-bold tracking-wide">ABOUT</h2>
 
         <p className="mt-4 sm:mt-6 text-xs sm:text-lg leading-relaxed text-gray-100">
-          Ameya IT Solutions is a technology-driven company focused on delivering reliable and scalable 
+          We are a technology-driven company focused on delivering reliable and scalable 
 digital solutions. We help businesses streamline operations, improve efficiency, and accelerate 
-growth through modern technologies like web development, cloud computing, SAP integration, 
+growth through modern technologies like web development, cloud computing, 
 and AI automation. 
           <br /><br />
          Our approach is simple understand your business needs, design the right solution, and deliver 
@@ -94,10 +94,7 @@ clients.
             <p className="text-xs sm:text-sm">Cloud Infrastructure & DevOps Services</p>
           </div>
 
-          <div className="flex gap-3 items-center">
-            <div className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white"></div>
-            <p className="text-xs sm:text-sm">SAP Integration & Process Optimization</p>
-          </div>
+          
         </div>
       </div>
 

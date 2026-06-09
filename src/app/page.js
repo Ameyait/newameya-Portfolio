@@ -16,7 +16,7 @@ export default function Home() {
       <Tech />
       <Projects />
       <Finals/>
-      <Contact />
+      {/* <Contact /> */}
     </>
   );
 }

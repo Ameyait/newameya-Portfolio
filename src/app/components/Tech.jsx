@@ -85,23 +85,6 @@ export default function Tech() {
       ],
     },
     {
-      category: "SAP Technologies",
-      technologies: [
-        {
-          name: "SAP CPI",
-          img: "https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg",
-        },
-        {
-          name: "SAP ABAP",
-          img: "https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg",
-        },
-        {
-          name: "SAP UI5 / Fiori",
-          img: "https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg",
-        },
-      ],
-    },
-    {
       category: "AI & Automation",
       technologies: [
         {
@@ -158,13 +141,13 @@ export default function Tech() {
             <div className="flex items-center mb-8">
               <div className="w-2 h-10 bg-blue-600 rounded-full mr-4"></div>
               <h3 className="text-2xl font-bold text-gray-800">
-                {section.category}
+                {section?.category}
               </h3>
             </div>
 
             {/* TECHNOLOGY GRID */}
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
-              {section.technologies.map((tech, i) => (
+              {section?.technologies?.map((tech, i) => (
                 <div
                   key={i}
                   className="group bg-gradient-to-br from-white to-blue-50 border border-gray-200 rounded-2xl p-6 flex flex-col items-center justify-center min-h-[150px] transition-all duration-300 hover:shadow-2xl hover:-translate-y-3 hover:border-blue-400"
